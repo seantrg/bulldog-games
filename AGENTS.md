@@ -10,8 +10,9 @@
 
 ## Current zero-cost stack
 
-- Games: Ultimate Game Stash community files from GitHub, served through the local `/game/:id`
-  route (the CDNs return HTML as `text/plain`). Cover art is hotlinked from public sources.
+- Games: Ultimate Game Stash (`bubbls/ugs-singlefile`) and GN-Math (`gn-math/html` + `gn-math/covers`)
+  community files from GitHub, all served through the local `/game/:id` route (the CDNs return HTML
+  as `text/plain`). Cover art is hotlinked from public CDN sources.
 - Proxy: open-source Scramjet + Bare (`@mercuryworkshop/bare-transport` with
   `@tomphttp/bare-server-node`), served from `server.mjs` locally and from `api/bare/` on Vercel.
 - Fonts: Archivo Black and Inter, self-hosted OFL files in `public/fonts`.

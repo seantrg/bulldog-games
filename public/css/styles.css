@@ -229,6 +229,12 @@ button {
   color: #fff;
   background: rgba(255, 255, 255, 0.05);
 }
+.nav-button {
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
 .nav-link[aria-current="page"] {
   color: #fff;
 }

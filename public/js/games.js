@@ -142,7 +142,7 @@ export function createFeatureCard(game) {
       <div class="feature-meta">
         <span style="color:${color}">${game.category}</span>
         <span>·</span>
-        <span>Ultimate Game Stash</span>
+        <span>${escapeHtml(game.source || "Ultimate Game Stash")}</span>
       </div>
     </div>`;
   const img = card.querySelector("img");
@@ -176,6 +176,22 @@ export function toast(message) {
   toast._timer = setTimeout(() => node.classList.remove("show"), 2400);
 }
 
+/** Opens the current page inside an about:blank window so the tab looks blank. */
+export function openCloaked() {
+  const win = window.open("about:blank", "_blank");
+  if (!win || !win.document) {
+    toast("Allow pop-ups to use the cloak");
+    return;
+  }
+  const target = location.href.replace(/"/g, "&quot;");
+  const doc = win.document;
+  doc.open();
+  doc.write(`<!doctype html><html><head><meta charset="utf-8"><title>New Tab</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#fff}iframe{border:0;width:100%;height:100%;display:block}</style>
+</head><body><iframe src="${target}"></iframe></body></html>`);
+  doc.close();
+}
+
 export function wireHeader(catalog) {
   const headerSearch = document.querySelector("[data-header-search]");
   if (headerSearch) {
@@ -185,6 +201,13 @@ export function wireHeader(catalog) {
       location.href = q ? `/?q=${encodeURIComponent(q)}` : "/";
     });
   }
+
+  document.querySelectorAll("[data-cloak]").forEach((trigger) => {
+    trigger.addEventListener("click", (event) => {
+      event.preventDefault();
+      openCloaked();
+    });
+  });
 
   const random = document.querySelector("[data-random]");
   if (random && catalog) {
