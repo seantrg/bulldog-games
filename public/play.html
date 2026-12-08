@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Play · Bulldog Games</title>
+  <meta name="description" content="Play a game from the Ultimate Game Stash on Bulldog Games.">
+  <meta name="theme-color" content="#07060c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="play-page">
+  <header class="play-header">
+    <div class="wrap play-bar">
+      <a class="icon-btn" href="/" aria-label="Back to the library">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+      </a>
+
+      <a class="brand" href="/" aria-label="Bulldog Games home">
+        <img class="brand-mark" src="/img/logo-mark.jpg" alt="" width="38" height="38">
+        <span class="brand-type">
+          <span class="brand-word">BULLDOG</span>
+          <span class="brand-sub">GAMES</span>
+        </span>
+      </a>
+
+      <div class="play-title-wrap">
+        <h1 class="play-title" data-play-title>Loading…</h1>
+        <div class="play-sub">
+          <span data-play-category>—</span>
+          <span class="dot"></span>
+          <span data-play-stash>Ultimate Game Stash</span>
+        </div>
+      </div>
+
+      <div class="play-actions">
+        <button class="btn btn-ghost fav-btn" type="button" data-favorite aria-pressed="false" aria-label="Save to your stash">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+          <span class="btn-label" data-fav-label>Save</span>
+        </button>
+        <button class="icon-btn" type="button" data-copy aria-label="Copy link to this game" title="Copy link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.1 0l3-3a5 5 0 0 0-7.1-7.1l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.1 0l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.7"/></svg>
+        </button>
+        <button class="icon-btn" type="button" data-new-tab aria-label="Open game in a new tab" title="Open in a new tab">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/></svg>
+        </button>
+        <button class="btn btn-primary" type="button" data-fullscreen>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"/></svg>
+          <span class="btn-label">Fullscreen</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="stage" data-stage>
+    <div class="stage-frame">
+      <div class="stage-loader" data-loader>
+        <div class="loader-ring" aria-hidden="true"></div>
+        <div class="loader-label" data-loader-title>Loading the game</div>
+        <p class="loader-tip" data-loader-tip hidden></p>
+      </div>
+      <iframe
+        data-play-frame
+        title="Game"
+        allow="fullscreen; autoplay; gamepad; clipboard-write; accelerometer; gyroscope; magnetometer; xr-spatial-tracking"
+        allowfullscreen
+        referrerpolicy="no-referrer"
+      ></iframe>
+    </div>
+  </main>
+
+  <section class="play-below" data-related-section>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">More like <span class="tick">this</span></h2>
+          <p class="section-sub">Same genre, equally dangerous for your free time.</p>
+        </div>
+      </div>
+      <div class="related-grid" data-related></div>
+
+      <p class="anything-footnote">
+        Games are served from the community-run Ultimate Game Stash collection. If this one won't load,
+        <a href="/" data-source-link target="_blank" rel="noopener">open the game in its own tab</a>
+        or try another title from the library.
+      </p>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        <span>Bulldog Games — powered by the Ultimate Game Stash.</span>
+        <span>All games belong to their respective owners.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/play.js"></script>
+</body>
+</html>

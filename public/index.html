@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bulldog Games — the Ultimate Game Stash, unlocked</title>
+  <meta name="description" content="Play 1,700+ free browser games from the Ultimate Game Stash, or search anything with the built-in Scramjet browser.">
+  <meta name="theme-color" content="#07060c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#library">Skip to the games</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Bulldog Games home">
+        <img class="brand-mark" src="/img/logo-mark.jpg" alt="" width="46" height="46">
+        <span class="brand-type">
+          <span class="brand-word">BULLDOG</span>
+          <span class="brand-sub">GAMES</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="/" aria-current="page">Library</a>
+        <a class="nav-link" href="#picks">Picks</a>
+        <a class="nav-link" href="/anything.html">Anything</a>
+        <button class="btn btn-primary header-random" type="button" data-random>Random game</button>
+      </nav>
+
+      <form class="header-search" data-header-search role="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off">
+      </form>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="pulse-dot"></span> Ultimate Game Stash · Scramjet inside</p>
+            <h1>
+              <span class="line chrome">The stash</span>
+              <span class="line type-purple">is open.</span>
+            </h1>
+            <p class="hero-lede">
+              <strong data-stat-games>1,700</strong> free browser games from the Ultimate Game Stash —
+              no downloads, no accounts, no waiting. And when the arcade isn't enough,
+              the built-in browser reaches the rest of the web.
+            </p>
+
+            <form class="hero-search" data-hero-search role="search">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+              <input type="search" name="q" placeholder="Search 1,700+ games — try “slope”" aria-label="Search games" autocomplete="off">
+              <kbd>/</kbd>
+              <button class="btn btn-primary" type="submit">Search</button>
+            </form>
+
+            <div class="hero-actions">
+              <span>Free forever · New games added as the stash grows</span>
+              <button class="hero-web-link" type="button" data-hero-web>
+                Search the web with Scramjet
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-art" aria-hidden="true">
+            <div class="halo"></div>
+            <span class="spark spark-a">No installs</span>
+            <img src="/img/logo-mark.jpg" alt="" width="440" height="440">
+            <span class="spark spark-b">1,700+ games</span>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <div class="stat-value" data-stat-games>1,700</div>
+            <div class="stat-label">Games ready</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value" data-stat-categories>9</div>
+            <div class="stat-label">Genres</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">0<span>.</span></div>
+            <div class="stat-label">Installs needed</div>
+          </div>
+          <div class="stat">
+            <div class="stat-value">24<span>/</span>7</div>
+            <div class="stat-label">Always open</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="picks" data-featured>
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Bulldog <span class="tick">picks</span></h2>
+            <p class="section-sub">The games the crew keeps coming back to.</p>
+          </div>
+          <div class="rail-controls">
+            <button class="icon-btn" type="button" data-featured-prev aria-label="Scroll picks left">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18 9 12l6-6"/></svg>
+            </button>
+            <button class="icon-btn" type="button" data-featured-next aria-label="Scroll picks right">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="rail" data-featured-rail></div>
+      </div>
+    </section>
+
+    <section class="section" data-recent-section hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Back on <span class="tick">the leash</span></h2>
+            <p class="section-sub">Pick up where you left off.</p>
+          </div>
+        </div>
+        <div class="rail" data-recent-rail></div>
+      </div>
+    </section>
+
+    <section class="section" data-favorites-section hidden>
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Your <span class="tick">stash</span></h2>
+            <p class="section-sub">Saved games, kept on this device.</p>
+          </div>
+        </div>
+        <div class="rail" data-favorites-rail></div>
+      </div>
+    </section>
+
+    <section class="section" id="library">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">The <span class="tick">library</span></h2>
+            <p class="section-sub">Every game in the stash, one click from playing.</p>
+          </div>
+          <p class="library-count" data-count>Loading the stash…</p>
+        </div>
+
+        <div class="chip-row" data-chips role="group" aria-label="Filter by genre"></div>
+
+        <div class="library-toolbar">
+          <label class="library-search" data-library-search>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+            <input type="search" data-library-input placeholder="Filter the library by name…" aria-label="Filter the library" autocomplete="off">
+            <button class="clear-search" type="button" data-clear-search aria-label="Clear search">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+          </label>
+
+          <div class="select-wrap">
+            <select data-sort aria-label="Sort games">
+              <option value="az">A–Z</option>
+              <option value="za">Z–A</option>
+              <option value="random">Surprise me</option>
+            </select>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </div>
+        </div>
+
+        <div class="grid" data-grid></div>
+
+        <div class="empty-state" data-empty>
+          <span class="empty-emoji">🐾</span>
+          <h3>Nothing here yet</h3>
+          <p data-empty-query>Try a different title, or head to the Anything browser.</p>
+          <a class="btn btn-ghost" href="/anything.html">Open the Anything browser</a>
+        </div>
+
+        <div class="load-more-wrap" data-load-more-wrap>
+          <button class="btn btn-ghost" type="button" data-load-more>Load more games</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-brand">
+            <img src="/img/logo-mark.jpg" alt="" width="38" height="38">
+            <span class="brand-type" aria-hidden="true">
+              <span class="brand-word">BULLDOG</span>
+              <span class="brand-sub">GAMES</span>
+            </span>
+          </div>
+          <p class="footer-note">
+            Every game here comes from the community-run Ultimate Game Stash collection.
+            All games belong to their respective owners. The Anything browser is powered by
+            Scramjet and its Bare transport.
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="/">Library</a>
+          <a href="#picks">Picks</a>
+          <a href="/anything.html">Anything</a>
+          <a href="https://github.com/MercuryWorkshop/scramjet" target="_blank" rel="noopener">Scramjet</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>Bulldog Games — built for the crew.</span>
+        <span>No accounts. No installs. Just play.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

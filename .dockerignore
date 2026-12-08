@@ -1,0 +1,8 @@
+node_modules
+.git
+.gitignore
+.run
+.env
+*.log
+AGENTS.md
+deploy

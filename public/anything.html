@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anything · Bulldog Games</title>
+  <meta name="description" content="Search anything on the web through the Scramjet proxy built into Bulldog Games.">
+  <meta name="theme-color" content="#07060c">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="anything-page">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/" aria-label="Bulldog Games home">
+        <img class="brand-mark" src="/img/logo-mark.jpg" alt="" width="46" height="46">
+        <span class="brand-type">
+          <span class="brand-word">BULLDOG</span>
+          <span class="brand-sub">GAMES</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="/">Library</a>
+        <a class="nav-link" href="/#picks">Picks</a>
+        <a class="nav-link" href="/anything.html" aria-current="page">Anything</a>
+        <button class="btn btn-primary header-random" type="button" data-random>Random game</button>
+      </nav>
+
+      <form class="header-search" data-header-search role="search">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input type="search" name="q" placeholder="Search games" aria-label="Search games" autocomplete="off">
+      </form>
+    </div>
+  </header>
+
+  <main class="anything-main">
+    <div class="wrap">
+      <div class="browser">
+        <div class="browser-bar">
+          <button class="icon-btn" type="button" data-proxy-back aria-label="Back">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="icon-btn" type="button" data-proxy-forward aria-label="Forward">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <button class="icon-btn" type="button" data-proxy-reload aria-label="Reload page">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg>
+          </button>
+          <button class="icon-btn" type="button" data-proxy-home aria-label="New search">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+          </button>
+
+          <form class="address" data-address-form role="search">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>
+            <input type="text" data-address-input placeholder="Type a URL or search the web" aria-label="Address or search" autocomplete="off" spellcheck="false">
+            <span class="proxy-badge" data-proxy-state>ready</span>
+          </form>
+
+          <button class="icon-btn" type="button" data-proxy-open aria-label="Open the proxied page in a new tab" title="Open proxied page in a new tab">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8"/><path d="M20 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h5"/></svg>
+          </button>
+        </div>
+
+        <div class="proxy-status" data-proxy-status>
+          <span class="spinner" aria-hidden="true"></span>
+          <span data-proxy-status-text>Starting the tunnel…</span>
+        </div>
+
+        <div class="browser-stage" data-proxy-stage>
+          <div class="browser-start" data-proxy-start>
+            <div>
+              <p class="eyebrow"><span class="pulse-dot"></span> Scramjet · unrestricted browsing</p>
+              <h1 class="anything-title">Search <span class="type-purple">anything.</span></h1>
+              <p class="anything-lede">
+                The stash is only half the story. Type a search or a URL and Scramjet routes the page
+                through this server's tunnel — right inside Bulldog Games.
+              </p>
+
+              <form class="anything-search" data-proxy-form role="search">
+                <label class="address">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+                  <input type="text" data-proxy-input placeholder="Search anything, or paste a link…" aria-label="Search anything" autocomplete="off" spellcheck="false">
+                </label>
+                <button class="btn btn-primary" type="submit">
+                  <span class="btn-label">Go</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+              </form>
+
+              <div class="quick-links">
+                <a class="quick-link" href="#" data-quick="https://www.google.com"><span class="dot"></span>Google</a>
+                <a class="quick-link" href="#" data-quick="https://www.youtube.com"><span class="dot"></span>YouTube</a>
+                <a class="quick-link" href="#" data-quick="https://en.wikipedia.org"><span class="dot"></span>Wikipedia</a>
+                <a class="quick-link" href="#" data-quick="https://www.reddit.com"><span class="dot"></span>Reddit</a>
+                <a class="quick-link" href="#" data-quick="https://www.twitch.tv"><span class="dot"></span>Twitch</a>
+                <a class="quick-link" href="#" data-quick="https://www.roblox.com"><span class="dot"></span>Roblox</a>
+              </div>
+            </div>
+
+            <aside class="browser-side" aria-hidden="true">
+              <div class="side-glow"></div>
+              <img src="/img/logo-mark.jpg" alt="" width="280" height="280">
+              <div class="side-card">
+                <span class="lock">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+                </span>
+                <div>
+                  <strong>Bare transport</strong>
+                  Every request rides through this server.
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <div class="proxy-error" data-proxy-error>
+            <strong>Couldn't open that page</strong>
+            <span data-proxy-error-text></span>
+          </div>
+
+          <iframe
+            data-proxy-frame
+            title="Scramjet browser"
+            allow="fullscreen; autoplay; clipboard-write; gamepad; camera; microphone; geolocation"
+          ></iframe>
+        </div>
+      </div>
+
+      <p class="anything-footnote">
+        Browsing runs on <a href="https://github.com/MercuryWorkshop/scramjet" target="_blank" rel="noopener">Scramjet</a>.
+        Some sites block proxies, need a login, or break inside an embedded frame — if that happens,
+        try another site or open it directly. Service workers and a secure origin are required.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-bottom">
+        <span>Bulldog Games — the stash, plus the rest of the web.</span>
+        <span>Proxy requests leave from this server, not your browser.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/js/anything.js"></script>
+</body>
+</html>
